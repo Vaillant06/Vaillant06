@@ -2,7 +2,7 @@
 
 ### Building Scalable Software | Full-Stack Developer | AI Enthusiast
 
-> "Admirer for developing something useful for people. Learning new things that are currently needed to fulfill my dream."
+> "Spending my time to learn and build useful software systems that really helps people "
 
 I enjoy building reliable backend systems, exploring Machine Learning, and solving real-world problems through software. Currently pursuing a B.Tech in Information Technology and continuously learning modern technologies to build scalable applications.
 
