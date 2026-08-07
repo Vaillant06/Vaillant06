@@ -72,7 +72,7 @@ I enjoy building reliable backend systems, exploring Machine Learning, and solvi
 
 ## 🚀 Featured Projects
 
-### ⚡ QuickConnect ⭐
+### ⚡ QuickConnect ⭐ 
 
 A data-driven platform that helps NGOs manage community needs and coordinate volunteers. It transforms scattered data into prioritized insights and automatically matches the right volunteers to the right tasks.
 
@@ -224,6 +224,6 @@ Secure property rental backend built with FastAPI, PostgreSQL, SQLAlchemy, and J
 
 ---
 
-> _"Build. Learn. Improve. Repeat."_
+> *"Build. Learn. Improve. Repeat."*
 
 ⭐ Thanks for visiting my profile!
