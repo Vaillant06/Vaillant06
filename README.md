@@ -72,6 +72,27 @@ I enjoy building reliable backend systems, exploring Machine Learning, and solvi
 
 ## 🚀 Featured Projects
 
+### ⚡ QuickConnect ⭐
+
+A data-driven platform that helps NGOs manage community needs and coordinate volunteers. It transforms scattered data into prioritized insights and automatically matches the right volunteers to the right tasks.
+
+**Tech Stack:** React, Bootstrap, FastAPI, PostgreSQL, Leaflet.css, SMTP
+
+**Features**
+
+- Multi-source data input (forms, CSV, reports)
+- Needs prioritization based on urgency and impact
+- Intelligent volunteer-task matching
+- Real-time dashboard for NGOs
+- Notification system for volunteers
+- Task tracking and feedback loop
+
+🔗 Repository: https://github.com/Vaillant06/QuickConnect
+
+🔗 Live Demo: https://quick-connect-zeta.vercel.app/
+
+---
+
 ### 🎓 CollegeDiscoveryPlatform
 
 A full-stack web application that helps students discover, compare, and evaluate colleges across India.
@@ -80,7 +101,7 @@ A full-stack web application that helps students discover, compare, and evaluate
 
 **Features**
 
-- College directory with 500+ detailed profiles
+- College directory with listing colleges
 - Side-by-side college comparison
 - Exam-based college predictor
 - Course & entrance exam explorer
@@ -107,18 +128,20 @@ An AI-assisted drone-based crack detection model that detects and marks infrastr
 
 ---
 
-### 🏠 Rental Platform
+### 🛴 E-Scooter
 
-Secure property rental backend built with FastAPI, PostgreSQL, SQLAlchemy, and JWT Authentication.
+E-scooter mobile application built for a hackathon.
+
+**Tech Stack:** JavaScript
 
 **Features**
 
-- JWT Authentication
-- Property CRUD APIs
-- PostgreSQL Database
-- Dockerized Deployment
+- GPS-based ride tracking
+- QR code unlock system
+- Real-time battery status
+- In-app ride history
 
-🔗 Repository: https://github.com/Vaillant06/RentalPlatform
+🔗 Repository: https://github.com/Vaillant06/E-Scooter
 
 ---
 
@@ -131,26 +154,23 @@ Attendance automation system that updates Excel sheets using FastAPI and OpenPyX
 - Attendance automation
 - Excel integration
 - Simple web interface
+- View and analyse statistics of attendance file upload
+
+🔗 Repository: https://github.com/Vaillant06/MarkMe-SSN-Attendance-Marker
 
 ---
 
-### 🛴 E-Scooter
+### 🏠 Rental Platform
 
-E-scooter mobile application built for a hackathon.
+Secure property rental backend built with FastAPI, PostgreSQL, SQLAlchemy, and JWT Authentication.
 
-**Tech Stack:** JavaScript
+**Features**
 
-🔗 Repository: https://github.com/Vaillant06/E-Scooter
+- JWT Authentication
+- Property CRUD APIs
+- PostgreSQL Database
 
----
-
-### ⚡ QuickConnect
-
-A unified system where data from different sources is collected and prioritized based on needs.
-
-**Tech Stack:** JavaScript
-
-🔗 Repository: https://github.com/Vaillant06/QuickConnect
+🔗 Repository: https://github.com/Vaillant06/RentalPlatform
 
 ---
 
