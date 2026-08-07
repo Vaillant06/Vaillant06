@@ -1,6 +1,6 @@
 # Hi there, I'm Sree 👋
 
-### Building Scalable Software | 
+### Building Scalable Software | Full-Stack Developer | AI Enthusiast
 
 > "Admirer for developing something useful for people. Learning new things that are currently needed to fulfill my dream."
 
