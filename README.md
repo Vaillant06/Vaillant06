@@ -2,7 +2,7 @@
 
 ### Building Scalable Software | Full-Stack Developer | AI Enthusiast
 
-> "Spending my time to learn and build useful software systems that really helps people "
+> "Spending my time to learn and build useful software systems that really help people "
 
 I enjoy building reliable backend systems, exploring Machine Learning, and solving real-world problems through software. Currently pursuing a B.Tech in Information Technology and continuously learning modern technologies to build scalable applications.
 
@@ -204,6 +204,6 @@ A unified system where data from different sources is collected and prioritized 
 
 ---
 
-> *"Build. Learn. Improve. Repeat."*
+> _"Build. Learn. Improve. Repeat."_
 
 ⭐ Thanks for visiting my profile!
