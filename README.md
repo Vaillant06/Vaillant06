@@ -1,6 +1,6 @@
 # Hi there, I'm Sree 👋
 
-### Backend Developer | AI Enthusiast | B.Tech IT Student
+### Building Scalable Software | 
 
 > "Admirer for developing something useful for people. Learning new things that are currently needed to fulfill my dream."
 
