@@ -1,18 +1,18 @@
-# Hi there, I'm Sree 👋
+# Hi there, I'm Sreenath 👋
 
 ### Building Scalable Software | Full-Stack Developer | AI Enthusiast
 
-> "Spending my time to learn and build useful software systems that really help people "
+> "I spend my time learning and building scalable applications integrated with AI"
 
-I enjoy building reliable backend systems, exploring Machine Learning, and solving real-world problems through software. Currently pursuing a B.Tech in Information Technology and continuously learning modern technologies to build scalable applications.
+I enjoy building reliable backend systems, exploring machine learning, and solving real-world problems through software. I’m pursuing a B.Tech in Information Technology and learning modern tools for building scalable applications.
 
 ---
 
 ## 👨‍💻 About Me
 
 - 🎓 B.Tech Information Technology Student at SSN College of Engineering
-- 📍 Based in Chennai, India
-- 💻 Passionate about Backend Development, AI, and Machine Learning
+- 📍 Madurai, India
+- 💻 Passionate about Fullstacks Development, AI, and Machine Learning
 - 🚀 Building scalable REST APIs with FastAPI, Node.js, and PostgreSQL
 - 🤖 Exploring Computer Vision and Agentic AI
 - 🐧 Ubuntu Linux User
@@ -27,6 +27,7 @@ I enjoy building reliable backend systems, exploring Machine Learning, and solvi
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
@@ -53,12 +54,14 @@ I enjoy building reliable backend systems, exploring Machine Learning, and solvi
 ![YOLO](https://img.shields.io/badge/YOLOv8-00FFFF?style=for-the-badge&logo=ultralytics&logoColor=black)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![Roboflow](https://img.shields.io/badge/Roboflow-FF6C37?style=for-the-badge&logo=roboflow&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 ### Database
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
 ### Tools
 
@@ -67,18 +70,19 @@ I enjoy building reliable backend systems, exploring Machine Learning, and solvi
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 
 ---
 
 ## 🚀 Featured Projects
 
-### ⚡ QuickConnect ⭐ 
+### ⚡ QuickConnect
 
 A data-driven platform that helps NGOs manage community needs and coordinate volunteers. It transforms scattered data into prioritized insights and automatically matches the right volunteers to the right tasks.
 
-**Tech Stack:** React, Bootstrap, FastAPI, PostgreSQL, Leaflet.css, SMTP
+**Tech stack:** React, Bootstrap, FastAPI, PostgreSQL, Leaflet, SMTP
 
-**Features**
+**Highlights**
 
 - Multi-source data input (forms, CSV, reports)
 - Needs prioritization based on urgency and impact
@@ -87,9 +91,7 @@ A data-driven platform that helps NGOs manage community needs and coordinate vol
 - Notification system for volunteers
 - Task tracking and feedback loop
 
-🔗 Repository: https://github.com/Vaillant06/QuickConnect
-
-🔗 Live Demo: https://quick-connect-zeta.vercel.app/
+**Links:** [Repository](https://github.com/Vaillant06/QuickConnect) · [Live demo](https://quick-connect-zeta.vercel.app/)
 
 ---
 
@@ -97,17 +99,17 @@ A data-driven platform that helps NGOs manage community needs and coordinate vol
 
 A full-stack web application that helps students discover, compare, and evaluate colleges across India.
 
-**Tech Stack:** React 19, Vite, Express 5, Node.js 22, PostgreSQL, Prisma ORM
+**Tech stack:** React 19, Vite, Express 5, Node.js 22, PostgreSQL, Prisma ORM
 
-**Features**
+**Highlights**
 
-- College directory with listing colleges
+- College directory
 - Side-by-side college comparison
 - Exam-based college predictor
 - Course & entrance exam explorer
 - User reviews and ratings
 
-🔗 Repository: https://github.com/Vaillant06/CollegeDiscoveryPlatform
+**Link:** [Repository](https://github.com/Vaillant06/CollegeDiscoveryPlatform)
 
 ---
 
@@ -115,16 +117,16 @@ A full-stack web application that helps students discover, compare, and evaluate
 
 An AI-assisted drone-based crack detection model that detects and marks infrastructure cracks using segmentation.
 
-**Tech Stack:** Python, Ultralytics YOLOv8, OpenCV, Roboflow
+**Tech stack:** Python, Ultralytics YOLOv8, OpenCV, Roboflow
 
-**Features**
+**Highlights**
 
 - Pixel-level crack boundary segmentation
 - Real-time mobile inference
 - Resume-training support
 - Predictions with confidence scores
 
-🔗 Repository: https://github.com/Vaillant06/Crack_Detection
+**Link:** [Repository](https://github.com/Vaillant06/Crack_Detection)
 
 ---
 
@@ -132,16 +134,16 @@ An AI-assisted drone-based crack detection model that detects and marks infrastr
 
 E-scooter mobile application built for a hackathon.
 
-**Tech Stack:** JavaScript
+**Tech stack:** JavaScript
 
-**Features**
+**Highlights**
 
 - GPS-based ride tracking
 - QR code unlock system
 - Real-time battery status
 - In-app ride history
 
-🔗 Repository: https://github.com/Vaillant06/E-Scooter
+**Link:** [Repository](https://github.com/Vaillant06/E-Scooter)
 
 ---
 
@@ -149,28 +151,32 @@ E-scooter mobile application built for a hackathon.
 
 Attendance automation system that updates Excel sheets using FastAPI and OpenPyXL.
 
-**Features**
+**Tech stack:** FastAPI, Python, OpenPyXL
+
+**Highlights**
 
 - Attendance automation
 - Excel integration
 - Simple web interface
 - View and analyse statistics of attendance file upload
 
-🔗 Repository: https://github.com/Vaillant06/MarkMe-SSN-Attendance-Marker
+**Link:** [Repository](https://github.com/Vaillant06/MarkMe-SSN-Attendance-Marker)
 
 ---
 
 ### 🏠 Rental Platform
 
-Secure property rental backend built with FastAPI, PostgreSQL, SQLAlchemy, and JWT Authentication.
+Secure property rental backend built with FastAPI, PostgreSQL, SQLAlchemy, and JWT authentication.
 
-**Features**
+**Tech stack:** FastAPI, PostgreSQL, SQLAlchemy, JWT
 
-- JWT Authentication
+**Highlights**
+
+- JWT authentication
 - Property CRUD APIs
-- PostgreSQL Database
+- PostgreSQL database
 
-🔗 Repository: https://github.com/Vaillant06/RentalPlatform
+**Link:** [Repository](https://github.com/Vaillant06/RentalPlatform)
 
 ---
 
@@ -200,7 +206,7 @@ Secure property rental backend built with FastAPI, PostgreSQL, SQLAlchemy, and J
 
 - System Design
 - Docker & Kubernetes
-- Machine Learning & Computer Vision
+- Machine learning and computer vision
 - Cloud Computing
 - Distributed Systems
 
@@ -209,10 +215,10 @@ Secure property rental backend built with FastAPI, PostgreSQL, SQLAlchemy, and J
 ## 🎯 2026 Goals
 
 - Contribute to Open Source
-- Build production-ready backend applications
-- Kubernetes
+- Build production-ready fullstack applications
+- Learn Kubernetes
 - Improve competitive programming
-- Explore Generative AI & Agentic AI
+- Explore generative AI and agentic AI
 
 ---
 
